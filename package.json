@@ -1,0 +1,26 @@
+{
+  "name": "weather-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for AI agents — weather forecasts, air quality, UV index, historical data. Powered by Open-Meteo (free, unlimited, no API key).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "weather-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "weather", "forecast", "climate", "air-quality", "open-meteo", "ai-agent"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
